@@ -1,20 +1,31 @@
-# Skill Engineering Hub（SEH）
+# AI Skill 工程中枢（SEH）
 
-SEH 帮助管理可复用 AI Skill 的创建、变更、审计、迁移、发布与恢复。本仓库包含可以交给 Agent 使用的 **SEH Skill**，以及独立的 **SEH Python 软件原型**。
+[下载 Skill 4.0.0](https://github.com/loongwang15-dot/seh-engineering/releases/download/seh-skill-v4.0.0/ai-skill-engineering-hub-v4.0.0.zip) · [新装、升级与回滚](docs/deployment/local_installation.md) · [版本记录](CHANGELOG.md)
+
+用它创建、精简、审计或迁移 Skill。4.0.0 把常用入口缩短到约 1.8 KB。小修改只检查受影响的部分。跨包改动与部署仍保留旧版、验证结果和恢复路径。日常创作不启动工程流程。
 
 | 内容 | 当前版本 | 入口与状态 |
 | --- | --- | --- |
-| SEH Skill | 3.0.1 | [SKILL.md](packages/ai-skill-engineering-hub/SKILL.md)；验证候选，`unverified` |
-| Python 软件 | 1.0.0 | [pyproject.toml](pyproject.toml)；基础库与固定目录检查器原型 |
+| SEH Skill | 4.0.0 | [入口](packages/ai-skill-engineering-hub/SKILL.md) · [部署包与清单](releases/seh-skill/v4.0.0/) · [验证范围](reports/seh/v4.0.0/README.md) |
+| Python 软件 | 1.0.0 | [pyproject.toml](pyproject.toml) · 基础库与固定目录检查器原型 |
 
-两条版本线分别维护。Skill 不需要先安装软件；软件的旧目录检查器也不能作为 v3.0.1 Skill 的质量认证。
+两条版本线分别维护。使用 Skill 无需安装 Python 软件原型。
 
-## 从这里开始
+## 首次使用
 
-- **使用 Skill**：[源包说明](packages/ai-skill-engineering-hub/README.md)、[九种任务模式](packages/ai-skill-engineering-hub/SKILL.md)、[候选下载包](releases/seh-skill/v3.0.1/README.md)。
-- **查看质量**：[当前已知问题](docs/known-issues.md)、[v3.0.1 修复验证](reports/seh/v3.0.1/README.md)、[系统审核](reports/seh/v3.0.0/audit/SEH系统审核报告.md)、[优化验收与证据](reports/seh/v3.0.0/README.md)。
-- **开发维护**：[检查方法](docs/development.md)、[文档索引](docs/README.md)、[目录规则](docs/repository-layout.md)、[版本变化](CHANGELOG.md)。
-- **恢复历史**：[归档索引](archives/README.md)、[v2.4 源包快照](archives/seh-skill/v2.4-before-20261013/ai-skill-engineering-hub/SKILL.md)。
+解压上方 ZIP，在含 `install.py` 的目录打开终端。用 Python 3.10+ 运行以下命令，第二条中的路径应指向已有项目。
+
+```sh
+python install.py
+python install.py --project "目标项目路径"
+```
+
+检查输出应为 `4.0.0 files 14 mismatches []`。用户级安装改用 `python install.py --user`。已有同名目录时请先阅读[升级指南](docs/deployment/local_installation.md)。新开目标项目会话，输入 `$ai-skill-engineering-hub 只读审计指定的 Skill，指出重复触发和应保留的检查脚本。`
+
+## 维护与历史
+
+- [开发与检查](docs/development.md) · [已知问题](docs/known-issues.md) · [文档索引](docs/README.md) · [目录规则](docs/repository-layout.md)
+- [3.0.1 原版](releases/seh-skill/v3.0.1/) · [3.0.1 修复验证](reports/seh/v3.0.1/README.md) · [3.0.0 审核](reports/seh/v3.0.0/README.md) · [更早归档](archives/README.md)
 
 ## 仓库结构
 
@@ -26,7 +37,7 @@ tests/          软件与安装恢复测试
 templates/      旧固定目录模板，保留兼容用途
 registry/       软件原型的注册表数据
 reports/        验收、审核和文件保留记录
-releases/       有版本的 Skill 候选下载包
+releases/       各版 Skill 下载包与校验清单
 archives/       可恢复的历史源与既有归档
 .github/        基础自动检查
 ```
@@ -35,6 +46,4 @@ archives/       可恢复的历史源与既有归档
 
 ## 当前验证边界
 
-v3.0.1 保留原 28 项并通过全部 39 项辅助工具测试；软件保留 11 项基础测试，安装器新增 7 项隔离恢复测试。原 6 个检查器反例已按正确预期验证。历史 12 个工程请求与 CLI 单例不自动扩展为新版完整认证；全量旧模型行为回归、完整目标应用运行和长期收益仍未完全验证。
-
-v3.0.0 的候选 ZIP 和原始审核结论保持不变。v3.0.1 修复 F-01 至 F-04，当前 tools/ 安装器处理 F-05；详细结果见修复报告。辅助工具 PASS 不能单独证明完整生产资格。
+本地已通过 39 项 Skill 辅助测试和 18 项软件与安装恢复测试。已验证便携包安装与 Codex 发现。完整跨平台模型行为与生产质量仍标记为 `unverified`。

@@ -16,3 +16,5 @@ Skill 辅助工具目前 39 项 unittest，包括原 28 项和新增 11 项边�
 修改后更新版本、差异及实际证据；候选 ZIP 与指定源逐文件、逐哈希一致。v3.0.0 [审核报告](../reports/seh/v3.0.0/audit/SEH系统审核报告.md)保留当时结论；v3.0.1 [修复报告](../reports/seh/v3.0.1/README.md)记录新结果，不覆盖旧记录。
 
 历史 PASS 不自动适用于改变后的源。CI 不安装目标应用，不认证完整模型行为。当前安装入口见[本地安装与恢复](deployment/local_installation.md)。
+
+[4.0.0 验证记录](../reports/seh/v4.0.0/README.md)对应本次发布。核对 ZIP 时比较技能子目录的 14 份文件，再单独核对清单中 installer_files 的三个文件。

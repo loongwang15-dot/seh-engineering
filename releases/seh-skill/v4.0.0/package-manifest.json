@@ -1,0 +1,79 @@
+{
+  "version": "4.0.0",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "ccf9881ba535032ace5f439966e514ce685652c175906fac424b80f8a59190a9"
+    },
+    {
+      "path": "README.md",
+      "sha256": "84abb0a7492f2c507f647279cb97abf914187c42f6bfd499a31a0c3d150baaab"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "166f8d7a4b4fee5486c105ec1349b804477b10a79d795edd042e90092f31538a"
+    },
+    {
+      "path": "VERSION",
+      "sha256": "e1d49c569ae09b2ede16e2d83820a3809b35eb6c44c13ba9b5330598d6b8f43c"
+    },
+    {
+      "path": "manifest.yaml",
+      "sha256": "db48c48dfeff9d46ff1ef6bcb55342026bd47a930b73b696c441763238796e9c"
+    },
+    {
+      "path": "references/acceptance-matrix.md",
+      "sha256": "84e02198c9c931a49f733f53e7a2f75d68ddd1938e8acd213dacd8ff70ca94b7"
+    },
+    {
+      "path": "references/governance.md",
+      "sha256": "b761eea57332dbbe5d114129946a73d30a16821511ecd90ef336982f81536b60"
+    },
+    {
+      "path": "references/modes-authoring.md",
+      "sha256": "3d259366a35b6aeec01842b6cf37c672a2c1672f6f6c7779b02ce49266fe7972"
+    },
+    {
+      "path": "references/modes-lifecycle.md",
+      "sha256": "9fc4dcee09342fc344df08e5dee0b0ee8559f725774edcb4ea52f852eb90334f"
+    },
+    {
+      "path": "references/modes-refactor.md",
+      "sha256": "534d15c5f9f7d1ac03c5d1966d5c9e3222e0d40b9222b6e987e4b4f484814c29"
+    },
+    {
+      "path": "references/requirement-ledger.md",
+      "sha256": "4b201b1e96bfe6b7a9970bdb0fe62598c6a852024ea063fe790ea3d17f159964"
+    },
+    {
+      "path": "references/version-history.md",
+      "sha256": "b10c343e734c456b58d9c6a5ea2d471243340125ea74f96083e75d27a1794b4a"
+    },
+    {
+      "path": "scripts/seh_checks.py",
+      "sha256": "f7202581dd87f1978099c0ec3cb1c33ed4a15b40940552c472650e980382b0f2"
+    },
+    {
+      "path": "tests/test_seh_checks.py",
+      "sha256": "b431b01d225fc1e8a33b64fc85ca5d02576605a202328e723c27e58005c67a6f"
+    }
+  ],
+  "archive": "ai-skill-engineering-hub-v4.0.0.zip",
+  "archive_sha256": "ba12c2045ac285f2f3da73132b44bae26d3c006a1d52b67d9289c8af675d4b3e",
+  "installer_files": [
+    {
+      "path": "deployment-manifest.json",
+      "sha256": "66a644e5109a19ec7b8a3bb1a2b6001b75f6097ad9871f9600d0c6531a621833"
+    },
+    {
+      "path": "install.py",
+      "sha256": "9664d07741cabd50350fef28c6cbca6ab5be0ff2fb5db96fa6feb5cb95e2c48b"
+    },
+    {
+      "path": "部署说明.md",
+      "sha256": "a31af28b5cea6f207337797c6cb40125a58565a100726c1f55823aafb05fb416"
+    }
+  ],
+  "zip_roundtrip": "PASS",
+  "runtime_qualification": "UNVERIFIED; not inferred from archive or unit-test passes"
+}

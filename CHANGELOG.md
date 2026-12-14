@@ -1,5 +1,11 @@
 # 仓库变更记录
 
+## 2026-12-14 — AI Skill 工程中枢 4.0.0
+
+- 精简工程入口。小修只做针对性检查，跨包变更和部署保留备份、回读和恢复路径。
+- 保留原有脚本、参考和测试。新增[便携包](releases/seh-skill/v4.0.0/)与[安装升级指南](docs/deployment/local_installation.md)。
+- [本次验证](reports/seh/v4.0.0/README.md)独立记录。历史下载包保持原样，Python 软件仍为 1.0.0。
+
 ## 2026-10-14 — SEH Skill 3.0.1 缺陷修复
 
 - 修复 F-01 至 F-04，保留原测试并增加反例与合法对照；实际验证见[修复报告](reports/seh/v3.0.1/README.md)。
